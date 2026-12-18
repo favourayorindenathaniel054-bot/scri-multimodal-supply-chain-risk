@@ -1,0 +1,25 @@
+year,model,n,positives,AUC,PR_AUC,Brier
+2022,Persistence (1 - ratio),1300,40,0.7399,0.1013,0.0325
+2022,Seasonal climatology,1300,40,0.7383,0.1258,0.0355
+2022,Logistic (port only),1300,40,0.7909,0.1291,0.0432
+2022,Logistic (all modalities),1300,40,0.7347,0.1102,0.0438
+2022,LightGBM (port only),1300,40,0.8154,0.2759,0.0264
+2022,"MM-EWS LightGBM (all modalities, proposed)",1300,40,0.8090,0.3609,0.0254
+2023,Persistence (1 - ratio),1300,75,0.6313,0.1003,0.0620
+2023,Seasonal climatology,1300,75,0.6849,0.2316,0.0507
+2023,Logistic (port only),1300,75,0.7908,0.2390,0.0543
+2023,Logistic (all modalities),1300,75,0.7885,0.2201,0.0578
+2023,LightGBM (port only),1300,75,0.8201,0.4862,0.0417
+2023,"MM-EWS LightGBM (all modalities, proposed)",1300,75,0.8446,0.5104,0.0421
+2024,Persistence (1 - ratio),1325,65,0.6538,0.0871,0.0617
+2024,Seasonal climatology,1325,65,0.6738,0.1298,0.0485
+2024,Logistic (port only),1325,65,0.6956,0.1639,0.0571
+2024,Logistic (all modalities),1325,65,0.6692,0.1438,0.0586
+2024,LightGBM (port only),1325,65,0.8019,0.3544,0.0387
+2024,"MM-EWS LightGBM (all modalities, proposed)",1325,65,0.7886,0.3755,0.0379
+2025,Persistence (1 - ratio),1175,102,0.6602,0.1591,0.0806
+2025,Seasonal climatology,1175,102,0.7077,0.2254,0.0759
+2025,Logistic (port only),1175,102,0.5734,0.1306,0.0904
+2025,Logistic (all modalities),1175,102,0.5486,0.1176,0.0913
+2025,LightGBM (port only),1175,102,0.8233,0.3956,0.0712
+2025,"MM-EWS LightGBM (all modalities, proposed)",1175,102,0.8013,0.3827,0.0729

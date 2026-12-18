@@ -1,0 +1,13 @@
+cost_ratio_cu_co,critical_fractile,policy,mean_cost,on_time_rate,mean_promised_days,mean_days_late_if_late
+1,0.5000,Scheduled days (status quo),1.2848,0.4273,2.9387,1.6138
+1,0.5000,Global empirical quantile,1.3950,0.5245,3.0000,1.9950
+1,0.5000,Mode-specific empirical quantile,0.9820,0.6560,3.4801,1.4597
+1,0.5000,"Conditional quantile, LightGBM (proposed)",0.9743,0.6815,3.4961,1.5395
+3,0.7500,Scheduled days (status quo),3.1333,0.4273,2.9387,1.6138
+3,0.7500,Global empirical quantile,2.1301,0.8419,5.0000,1.0000
+3,0.7500,Mode-specific empirical quantile,1.4594,0.8419,4.3292,1.0000
+3,0.7500,"Conditional quantile, LightGBM (proposed)",1.4621,0.8693,4.4302,1.0220
+9,0.9000,Scheduled days (status quo),8.6789,0.4273,2.9387,1.6138
+9,0.9000,Global empirical quantile,2.4976,1.0000,6.0000,0.0000
+9,0.9000,Mode-specific empirical quantile,1.6214,1.0000,5.1238,0.0000
+9,0.9000,"Conditional quantile, LightGBM (proposed)",1.6049,0.9971,5.0784,1.0000

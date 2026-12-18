@@ -1,0 +1,113 @@
+h,model,benchmark,DM_stat,p_value,p_holm
+1,AR(p),Random walk,0.5211,0.6028,0.6028
+1,Factor (AR+PCA),Random walk,1.6853,0.0933,0.2782
+1,Ridge (all),Random walk,3.6001,0.0004,0.0051
+1,Elastic net (all),Random walk,1.9708,0.0500,0.2782
+1,Random forest (all),Random walk,3.3892,0.0008,0.0091
+1,LightGBM (all),Random walk,3.0346,0.0027,0.0269
+1,AR-only ridge,Random walk,1.9868,0.0482,0.2782
+1,Expert:macro,Random walk,3.7814,0.0002,0.0028
+1,Expert:freight,Random walk,3.4709,0.0006,0.0075
+1,Expert:commodity,Random walk,2.7345,0.0067,0.0607
+1,Expert:uncertainty,Random walk,2.6188,0.0094,0.0754
+1,Expert:disaster,Random walk,2.3656,0.0189,0.1320
+1,Equal-weight experts,Random walk,2.0031,0.0464,0.2782
+1,MEF (proposed),Random walk,1.8501,0.0656,0.2782
+1,Random walk,AR(p),-0.5211,0.6028,0.6028
+1,Factor (AR+PCA),AR(p),2.0593,0.0406,0.0812
+1,Ridge (all),AR(p),3.7031,0.0003,0.0027
+1,Elastic net (all),AR(p),2.5163,0.0126,0.0377
+1,Random forest (all),AR(p),3.8809,0.0001,0.0016
+1,LightGBM (all),AR(p),3.5750,0.0004,0.0039
+1,AR-only ridge,AR(p),3.0399,0.0026,0.0132
+1,Expert:macro,AR(p),4.8407,0.0000,0.0000
+1,Expert:freight,AR(p),3.4910,0.0006,0.0046
+1,Expert:commodity,AR(p),3.7540,0.0002,0.0024
+1,Expert:uncertainty,AR(p),3.9881,0.0001,0.0012
+1,Expert:disaster,AR(p),3.1654,0.0018,0.0119
+1,Equal-weight experts,AR(p),3.1766,0.0017,0.0119
+1,MEF (proposed),AR(p),2.8895,0.0042,0.0169
+3,AR(p),Random walk,0.1913,0.8484,1.0000
+3,Factor (AR+PCA),Random walk,1.2416,0.2157,1.0000
+3,Ridge (all),Random walk,0.6251,0.5326,1.0000
+3,Elastic net (all),Random walk,1.0562,0.2920,1.0000
+3,Random forest (all),Random walk,1.3757,0.1703,1.0000
+3,LightGBM (all),Random walk,0.9503,0.3430,1.0000
+3,AR-only ridge,Random walk,0.9345,0.3511,1.0000
+3,Expert:macro,Random walk,0.6619,0.5087,1.0000
+3,Expert:freight,Random walk,1.3110,0.1912,1.0000
+3,Expert:commodity,Random walk,0.7476,0.4555,1.0000
+3,Expert:uncertainty,Random walk,0.9127,0.3624,1.0000
+3,Expert:disaster,Random walk,0.7223,0.4709,1.0000
+3,Equal-weight experts,Random walk,0.4801,0.6316,1.0000
+3,MEF (proposed),Random walk,0.4670,0.6410,1.0000
+3,Random walk,AR(p),-0.1913,0.8484,1.0000
+3,Factor (AR+PCA),AR(p),1.4996,0.1351,1.0000
+3,Ridge (all),AR(p),0.8719,0.3842,1.0000
+3,Elastic net (all),AR(p),1.3603,0.1751,1.0000
+3,Random forest (all),AR(p),2.0567,0.0409,0.5723
+3,LightGBM (all),AR(p),1.3787,0.1694,1.0000
+3,AR-only ridge,AR(p),1.8307,0.0685,0.8903
+3,Expert:macro,AR(p),0.8822,0.3786,1.0000
+3,Expert:freight,AR(p),1.6663,0.0971,1.0000
+3,Expert:commodity,AR(p),1.4481,0.1490,1.0000
+3,Expert:uncertainty,AR(p),1.4500,0.1485,1.0000
+3,Expert:disaster,AR(p),0.8038,0.4224,1.0000
+3,Equal-weight experts,AR(p),0.9134,0.3620,1.0000
+3,MEF (proposed),AR(p),0.8515,0.3954,1.0000
+6,AR(p),Random walk,0.4341,0.6646,1.0000
+6,Factor (AR+PCA),Random walk,0.7482,0.4551,1.0000
+6,Ridge (all),Random walk,0.6287,0.5302,1.0000
+6,Elastic net (all),Random walk,0.3953,0.6930,1.0000
+6,Random forest (all),Random walk,0.6437,0.5204,1.0000
+6,LightGBM (all),Random walk,0.3770,0.7065,1.0000
+6,AR-only ridge,Random walk,0.5396,0.5900,1.0000
+6,Expert:macro,Random walk,0.4153,0.6784,1.0000
+6,Expert:freight,Random walk,0.9409,0.3478,1.0000
+6,Expert:commodity,Random walk,0.2850,0.7759,1.0000
+6,Expert:uncertainty,Random walk,0.7121,0.4771,1.0000
+6,Expert:disaster,Random walk,0.1449,0.8849,1.0000
+6,Equal-weight experts,Random walk,0.0767,0.9389,1.0000
+6,MEF (proposed),Random walk,-0.0133,0.9894,1.0000
+6,Random walk,AR(p),-0.4341,0.6646,1.0000
+6,Factor (AR+PCA),AR(p),0.3895,0.6973,1.0000
+6,Ridge (all),AR(p),0.6696,0.5038,1.0000
+6,Elastic net (all),AR(p),0.0979,0.9221,1.0000
+6,Random forest (all),AR(p),0.6055,0.5455,1.0000
+6,LightGBM (all),AR(p),0.1482,0.8824,1.0000
+6,AR-only ridge,AR(p),0.3764,0.7070,1.0000
+6,Expert:macro,AR(p),0.1150,0.9085,1.0000
+6,Expert:freight,AR(p),1.4217,0.1565,1.0000
+6,Expert:commodity,AR(p),-0.3954,0.6929,1.0000
+6,Expert:uncertainty,AR(p),0.6460,0.5190,1.0000
+6,Expert:disaster,AR(p),-0.7653,0.4449,1.0000
+6,Equal-weight experts,AR(p),-0.9652,0.3355,1.0000
+6,MEF (proposed),AR(p),-1.2131,0.2264,1.0000
+12,AR(p),Random walk,1.3978,0.1636,1.0000
+12,Factor (AR+PCA),Random walk,2.6039,0.0099,0.1381
+12,Ridge (all),Random walk,1.3502,0.1784,1.0000
+12,Elastic net (all),Random walk,-0.5672,0.5712,1.0000
+12,Random forest (all),Random walk,0.6408,0.5223,1.0000
+12,LightGBM (all),Random walk,0.8322,0.4062,1.0000
+12,AR-only ridge,Random walk,1.4745,0.1418,1.0000
+12,Expert:macro,Random walk,-0.9834,0.3265,1.0000
+12,Expert:freight,Random walk,1.4999,0.1351,1.0000
+12,Expert:commodity,Random walk,0.8121,0.4176,1.0000
+12,Expert:uncertainty,Random walk,0.6298,0.5295,1.0000
+12,Expert:disaster,Random walk,1.4268,0.1551,1.0000
+12,Equal-weight experts,Random walk,1.1151,0.2661,1.0000
+12,MEF (proposed),Random walk,0.4486,0.6542,1.0000
+12,Random walk,AR(p),-1.3978,0.1636,1.0000
+12,Factor (AR+PCA),AR(p),-1.0504,0.2947,1.0000
+12,Ridge (all),AR(p),0.4912,0.6238,1.0000
+12,Elastic net (all),AR(p),-1.2083,0.2283,1.0000
+12,Random forest (all),AR(p),-1.0535,0.2933,1.0000
+12,LightGBM (all),AR(p),-1.0143,0.3116,1.0000
+12,AR-only ridge,AR(p),-0.9152,0.3611,1.0000
+12,Expert:macro,AR(p),-1.2723,0.2047,1.0000
+12,Expert:freight,AR(p),1.4207,0.1568,1.0000
+12,Expert:commodity,AR(p),-0.6998,0.4848,1.0000
+12,Expert:uncertainty,AR(p),-0.9617,0.3373,1.0000
+12,Expert:disaster,AR(p),-0.9464,0.3450,1.0000
+12,Equal-weight experts,AR(p),-1.2159,0.2254,1.0000
+12,MEF (proposed),AR(p),-1.2275,0.2210,1.0000

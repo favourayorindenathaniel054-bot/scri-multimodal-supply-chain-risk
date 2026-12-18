@@ -1,0 +1,7 @@
+model,AUC_mean,AUC_std,PR_AUC_mean,PR_AUC_std,Brier_mean,Brier_std
+LightGBM (port only),0.8152,0.0094,0.3780,0.0875,0.0445,0.0190
+Logistic (all modalities),0.6853,0.1033,0.1480,0.0502,0.0629,0.0201
+Logistic (port only),0.7127,0.1031,0.1656,0.0515,0.0613,0.0203
+"MM-EWS LightGBM (all modalities, proposed)",0.8109,0.0240,0.4074,0.0693,0.0446,0.0202
+Persistence (1 - ratio),0.6713,0.0474,0.1120,0.0321,0.0592,0.0199
+Seasonal climatology,0.7012,0.0285,0.1781,0.0582,0.0527,0.0169

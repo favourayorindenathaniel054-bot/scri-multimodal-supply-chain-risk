@@ -1,0 +1,49 @@
+feature,mean_abs_shap,group
+Shipping Mode,0.9245,order
+Type,0.3601,order
+hist_mode,0.3297,history
+hour,0.2402,temporal
+Days for shipment (scheduled),0.1807,order
+load_all_1D,0.1668,load
+Order Country,0.0779,order
+hist_region_mode,0.0717,history
+Customer State,0.0472,order
+hist_country_mode,0.0469,history
+hist_city,0.0463,history
+load_mode_1D,0.0431,load
+Longitude,0.0398,order
+load_mode_7D,0.0317,load
+order_value,0.0309,order
+hist_product_mode,0.0275,history
+load_all_7D,0.0273,load
+dom,0.0168,temporal
+Order Region,0.0161,order
+Latitude,0.0159,order
+macro_GSCPI,0.0155,macro
+load_regmode_7D,0.0125,load
+items_in_order,0.0117,order
+load_regmode_1D,0.0107,load
+macro_VIXCLS,0.0104,macro
+hist_customer,0.0101,history
+load_region_1D,0.0099,load
+load_region_7D,0.0095,load
+month,0.0094,temporal
+dow,0.0074,temporal
+macro_FRGSHPUSM649NCIS,0.0069,macro
+macro_DCOILWTICO,0.0067,macro
+macro_TSIFRGHT,0.0063,macro
+macro_GPR,0.0057,macro
+Customer Segment,0.0052,order
+Category Name,0.0051,order
+hist_category,0.0049,history
+macro_GEPU_current,0.0045,macro
+macro_ISRATIO,0.0025,macro
+Order Item Discount Rate,0.0021,order
+Order Item Total,0.0018,order
+weekend,0.0011,temporal
+Market,0.0009,order
+Department Name,0.0005,order
+Order Item Product Price,0.0004,order
+Customer Country,0.0002,order
+Order Item Quantity,0.0002,order
+same_country,0.0000,order

@@ -1,0 +1,17 @@
+fold,model,AUC,Brier,ECE,Accuracy
+2017Q1,(a) Original (refit level-0),0.7608,0.1873,0.0191,0.7088
+2017Q1,(b) No refit (A-trained level-0),0.7571,0.1875,0.0137,0.7085
+2017Q1,(c) Cross-fitted meta and calibrator,0.7611,0.1869,0.0063,0.7064
+2017Q1,LightGBM (all modalities),0.7618,0.1898,0.0419,0.6989
+2017Q2,(a) Original (refit level-0),0.7477,0.1899,0.0129,0.7063
+2017Q2,(b) No refit (A-trained level-0),0.7433,0.1908,0.0182,0.7045
+2017Q2,(c) Cross-fitted meta and calibrator,0.7486,0.1900,0.0095,0.7058
+2017Q2,LightGBM (all modalities),0.7481,0.1937,0.0497,0.6981
+2017Q3,(a) Original (refit level-0),0.7798,0.1808,0.0197,0.7227
+2017Q3,(b) No refit (A-trained level-0),0.7761,0.1804,0.0147,0.7248
+2017Q3,(c) Cross-fitted meta and calibrator,0.7811,0.1808,0.0209,0.7262
+2017Q3,LightGBM (all modalities),0.7816,0.1811,0.0239,0.7244
+2017Q4+,(a) Original (refit level-0),0.7732,0.1824,0.0096,0.7172
+2017Q4+,(b) No refit (A-trained level-0),0.7704,0.1833,0.0061,0.7160
+2017Q4+,(c) Cross-fitted meta and calibrator,0.7740,0.1822,0.0102,0.7180
+2017Q4+,LightGBM (all modalities),0.7736,0.1850,0.0380,0.7026

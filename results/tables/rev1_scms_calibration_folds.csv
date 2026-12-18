@@ -1,0 +1,25 @@
+year,model,AUC,Brier,ECE,n_unique_scores
+2012,Isotonic (original),0.6613,0.1190,0.1813,25
+2012,"Isotonic, no refit",0.6218,0.0976,0.1403,20
+2012,Platt,0.6616,0.1155,0.1822,1256
+2012,Temperature,0.6616,0.1159,0.1824,1256
+2012,No second-stage calibration,0.6616,0.1159,0.1825,1256
+2012,Random forest (raw),0.6028,0.0838,0.0696,1242
+2013,Isotonic (original),0.6749,0.1593,0.1309,22
+2013,"Isotonic, no refit",0.6381,0.1545,0.1083,24
+2013,Platt,0.6853,0.1609,0.1315,1258
+2013,Temperature,0.6853,0.1610,0.1323,1258
+2013,No second-stage calibration,0.6853,0.1610,0.1321,1258
+2013,Random forest (raw),0.7464,0.1398,0.0787,1241
+2014,Isotonic (original),0.8015,0.1417,0.1393,39
+2014,"Isotonic, no refit",0.7638,0.1204,0.0402,30
+2014,Platt,0.8026,0.1153,0.0717,1510
+2014,Temperature,0.8026,0.1154,0.0723,1510
+2014,No second-stage calibration,0.8026,0.1154,0.0724,1510
+2014,Random forest (raw),0.8334,0.1126,0.0592,1451
+2015,Isotonic (original),0.7943,0.0940,0.0498,13
+2015,"Isotonic, no refit",0.7759,0.0953,0.0481,12
+2015,Platt,0.7864,0.0947,0.0330,1007
+2015,Temperature,0.7864,0.0947,0.0332,1007
+2015,No second-stage calibration,0.7864,0.0947,0.0331,1007
+2015,Random forest (raw),0.7963,0.0908,0.0214,927

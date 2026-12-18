@@ -1,0 +1,35 @@
+feature,mean_abs_shap
+hist_vendor,0.5798
+vendor,0.5338
+hist_fulfill_mode,0.3230
+lines_same_asn,0.3081
+country,0.2485
+macro_brent,0.2142
+vendor inco term,0.1795
+macro_airfreight_ppi,0.1596
+hist_site,0.1306
+manufacturing site,0.1191
+log_value,0.0970
+hist_country,0.0885
+log_weight,0.0826
+fulfill via,0.0792
+macro_gscpi,0.0772
+macro_gepu,0.0686
+log_qty,0.0666
+hist_country_mode,0.0664
+log_unit_price,0.0641
+sched_dow,0.0525
+log_pack_price,0.0516
+macro_gpr,0.0493
+sched_month,0.0489
+brand,0.0471
+dosage form,0.0282
+first line designation,0.0250
+shipment mode,0.0108
+sub classification,0.0025
+weight_in_other_asn,0.0022
+managed by,0.0000
+product group,0.0000
+pq_to_sched_days,0.0000
+po_missing,0.0000
+planned_lead_days,0.0000

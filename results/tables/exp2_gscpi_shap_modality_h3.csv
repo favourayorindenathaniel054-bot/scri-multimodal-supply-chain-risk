@@ -1,0 +1,7 @@
+modality,mean_abs_shap
+commodity,0.3202
+freight,0.3045
+autoregressive,0.2969
+macro,0.2407
+disaster,0.2004
+uncertainty,0.0985

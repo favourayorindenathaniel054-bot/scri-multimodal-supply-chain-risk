@@ -1,0 +1,5 @@
+model,AUC_mean,AUC_std,Brier_mean,Brier_std,ECE_mean,ECE_std,Accuracy_mean,Accuracy_std,pooled_AUC,pooled_ECE,dAUC_vs_original,dAUC_lo,dAUC_hi,p_boot
+(a) Original (refit level-0),0.7654,0.0142,0.1851,0.0042,0.0153,0.0049,0.7137,0.0076,0.7637,0.0048,,,,
+(b) No refit (A-trained level-0),0.7617,0.0146,0.1855,0.0046,0.0132,0.0051,0.7135,0.0090,0.7604,0.0052,-0.0034,-0.0054,-0.0015,0.0000
+(c) Cross-fitted meta and calibrator,0.7662,0.0144,0.1850,0.0042,0.0117,0.0064,0.7141,0.0098,0.7651,0.0058,0.0014,-0.0003,0.0030,0.1240
+LightGBM (all modalities),0.7663,0.0146,0.1874,0.0055,0.0384,0.0108,0.7060,0.0124,0.7651,0.0347,0.0013,0.0003,0.0024,0.0160

@@ -1,0 +1,10 @@
+cost_ratio_cu_co,critical_fractile,comparison,mean_cost_difference,ci95_lo,ci95_hi,p_bootstrap
+1,0.5000,proposed minus Scheduled days (status quo),-0.3105,-0.3178,-0.3030,0.0000
+1,0.5000,proposed minus Global empirical quantile,-0.4207,-0.4294,-0.4118,0.0000
+1,0.5000,proposed minus Mode-specific empirical quantile,-0.0077,-0.0107,-0.0045,0.0000
+3,0.7500,proposed minus Scheduled days (status quo),-1.6712,-1.6957,-1.6457,0.0000
+3,0.7500,proposed minus Global empirical quantile,-0.6680,-0.6803,-0.6542,0.0000
+3,0.7500,proposed minus Mode-specific empirical quantile,0.0027,-0.0033,0.0086,0.3700
+9,0.9000,proposed minus Scheduled days (status quo),-7.0740,-7.1569,-6.9896,0.0000
+9,0.9000,proposed minus Global empirical quantile,-0.8927,-0.9073,-0.8760,0.0000
+9,0.9000,proposed minus Mode-specific empirical quantile,-0.0165,-0.0209,-0.0120,0.0000

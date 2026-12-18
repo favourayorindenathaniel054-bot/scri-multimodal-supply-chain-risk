@@ -1,0 +1,3 @@
+regime,mean,variance,expected_duration_months,share_of_months,loglik,aic
+low pressure,-0.3953,0.1694,66.5901,0.7839,-287.5113,587.0227
+high pressure,1.4511,1.3143,21.1606,0.2161,-287.5113,587.0227

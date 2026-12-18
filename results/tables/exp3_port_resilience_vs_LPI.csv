@@ -1,0 +1,5 @@
+metric,n_ports,spearman_rho,p_value
+depth_pct,58,-0.1670,0.2101
+days_to_recovery,56,0.1743,0.1990
+resilience_index,58,-0.0959,0.4740
+resilience_loss_area,58,0.1319,0.3237
