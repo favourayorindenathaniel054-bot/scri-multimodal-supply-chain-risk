@@ -1,0 +1,7 @@
+modality,complete-case window,masked (late series removed),original
+autoregressive,0.0551,0.2711,0.2032
+commodity,0.3585,0.2236,0.2191
+disaster,0.1396,0.1632,0.1371
+freight,0.0751,0.0444,0.2084
+macro,0.3163,0.1999,0.1647
+uncertainty,0.0554,0.0979,0.0674

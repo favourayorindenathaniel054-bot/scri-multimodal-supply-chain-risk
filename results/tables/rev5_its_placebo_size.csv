@@ -1,0 +1,14 @@
+chokepoint,n_placebo_dates,share_p_lt_05,share_p_lt_01
+Bab el-Mandeb Strait,62,0.2419,0.0968
+Bosporus Strait,62,0.2258,0.1129
+Cape of Good Hope,62,0.1129,0.0484
+Dover Strait,62,0.1774,0.1129
+Gibraltar Strait,62,0.0645,0.0484
+Kerch Strait,62,0.3710,0.1613
+Korea Strait,62,0.1774,0.0484
+Malacca Strait,62,0.0968,0.0323
+Panama Canal,62,0.1774,0.0645
+Strait of Hormuz,62,0.3710,0.2742
+Suez Canal,62,0.1774,0.0484
+Taiwan Strait,62,0.1290,0.0000
+All,744,0.1935,0.0874

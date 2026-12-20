@@ -1,0 +1,31 @@
+ratio,policy,mean_cost,on_time,mean_promise
+1,Scheduled days (status quo),1.2848,0.4273,2.9387
+1,Global quantile,1.3950,0.5245,3.0000
+1,Mode-specific quantile table,0.9820,0.6560,3.4801
+1,Mode x market quantile table,0.9819,0.6682,3.5045
+1,"Conditional quantile, LightGBM",0.9744,0.6815,3.4961
+2,Scheduled days (status quo),2.2091,0.4273,2.9387
+2,Global quantile,1.9171,0.6850,4.0000
+2,Mode-specific quantile table,1.3012,0.8419,4.3292
+2,Mode x market quantile table,1.3012,0.8419,4.3292
+2,"Conditional quantile, LightGBM",1.3015,0.8215,4.1962
+3,Scheduled days (status quo),3.1333,0.4273,2.9387
+3,Global quantile,2.1301,0.8419,5.0000
+3,Mode-specific quantile table,1.4594,0.8419,4.3292
+3,Mode x market quantile table,1.4594,0.8419,4.3292
+3,"Conditional quantile, LightGBM",1.4622,0.8693,4.4302
+5,Scheduled days (status quo),4.9819,0.4273,2.9387
+5,Global quantile,2.4464,0.8419,5.0000
+5,Mode-specific quantile table,1.6214,1.0000,5.1238
+5,Mode x market quantile table,1.6214,1.0000,5.1238
+5,"Conditional quantile, LightGBM",1.6147,0.9635,4.8980
+9,Scheduled days (status quo),8.6789,0.4273,2.9387
+9,Global quantile,2.4976,1.0000,6.0000
+9,Mode-specific quantile table,1.6214,1.0000,5.1238
+9,Mode x market quantile table,1.6214,1.0000,5.1238
+9,"Conditional quantile, LightGBM",1.6049,0.9971,5.0783
+19,Scheduled days (status quo),17.9215,0.4273,2.9387
+19,Global quantile,2.4976,1.0000,6.0000
+19,Mode-specific quantile table,1.6214,1.0000,5.1238
+19,Mode x market quantile table,1.6214,1.0000,5.1238
+19,"Conditional quantile, LightGBM",1.5986,0.9998,5.0974

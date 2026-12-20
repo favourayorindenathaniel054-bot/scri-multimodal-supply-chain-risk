@@ -69,12 +69,13 @@ periods = [("full", "(a) Full period, 2008-2026"), ("2008-2019", "(b) 2008-2019"
 norm = TwoSlopeNorm(vmin=0.7, vcenter=1.0, vmax=1.5)
 fig, axes = plt.subplots(1, 4, figsize=(13, 4.4), sharey=True)
 for ax, (per, ttl) in zip(axes, periods):
-    m = acc[acc.period == per].pivot(index="model", columns="h", values="rel_RMSE_vs_RW").reindex(models)
+    rm = acc[acc.period == per].pivot(index="model", columns="h", values="RMSE")
+    m = (rm / rm.loc["Random walk"]).reindex(models)  # recomputed from RMSEs so labels match Table 5
     im = ax.imshow(m.values, cmap="RdBu_r", norm=norm, aspect="auto")
     for i in range(m.shape[0]):
         for j in range(m.shape[1]):
             v = m.values[i, j]
-            ax.text(j, i, f"{v:.2f}", ha="center", va="center", fontsize=7, color="white" if abs(v - 1) > 0.28 else INK,
+            ax.text(j, i, f"{v:.3f}", ha="center", va="center", fontsize=6.5, color="white" if abs(v - 1) > 0.28 else INK,
                     fontweight="bold" if v < 1 else "normal")
     ax.set_xticks(range(4), [f"h={h}" for h in m.columns]); ax.set_yticks(range(len(models)), [mlab.get(x, x) for x in models])
     ax.set_title(ttl, fontsize=9.5); ax.grid(False)

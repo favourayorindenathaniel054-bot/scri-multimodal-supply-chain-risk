@@ -1,11 +1,13 @@
 # Code: predictive supply-chain risk intelligence experiments
 
-Python 3.13. Install with `pip install -r requirements.txt`.
+Replication code and results for the article *From Disruption Detection to Adaptive Resilience* (submitted to *Supply Chain Analytics*). Code is in `code/`, result tables and figures in `results/`, and the record of every source dataset in `data/` (no raw data; see [DATA.md](DATA.md)).
 
-Set two environment variables, then run the scripts in order from this folder:
+Python 3.13. Install with `pip install -r code/requirements.txt`.
+
+Set two environment variables, then run the scripts in order from `code/`:
 
 ```
-export SCRI_DATA=/path/to/data        # the project's data/ folder
+export SCRI_DATA=/path/to/data        # folder rebuilt as described in DATA.md
 export SCRI_RESULTS=/path/to/results  # output folder (tables/, figures/ are created)
 python3 exp1_dataco_detection.py          # ~45 min on 4 cores; writes exp1_oof_proposed.npy used by exp4
 python3 exp2_gscpi_forecasting.py         # ~13 min
@@ -36,3 +38,14 @@ Random seed 20261216 throughout. All evaluation is rolling-origin; see the summa
 - `rev2_stacking_audit.py`: audits how MM-RiskNet is deployed on DataCo. Compares the original (refit), no-refit and cross-fitted meta-learner and calibrator. Output: `rev2_*.csv`.
 - `rev3_expediting_inference.py`: re-solves the weekly knapsacks and stores the avoided penalty for each week. A week-level bootstrap (2,000 draws) gives CIs and Holm-adjusted tests. Output: `rev3_*.csv`.
 - Run the scripts one at a time. Running them in parallel on 4 cores slows LightGBM down badly.
+
+## Revision 2 analyses (second review, 20 Dec 2026)
+Each script reads the data or earlier outputs and writes `rev4_*` to `rev8_*` tables; run them one at a time after the main experiments and Revision 1.
+- `rev4_gscpi_missingness.py` (~3 min): GSCPI layer under a complete-case window (all predictors observed, from 2017-02) and a masked design (late-starting predictors removed, estimation from 2001-02). SHAP shares, rank agreement, full MEF re-evaluation and modality ablation. Supplementary Table S2.
+- `rev5_its_placebo.py` (~5 min): ITS placebo dates, size of the HAC test on event-free dates, placebo-calibrated p-values, pre-trend breaks, seasonally differenced ITS and follow-up/censoring. Table 7 and Supplementary Table S3.
+- `rev6_optimization_sensitivity.py` (~20 min): expediting under nine cost and penalty structures and five budgets, with a week-level bootstrap. Needs `results/rev3_orders.pkl` from `rev3_expediting_inference.py`. Supplementary Table S4.
+- `rev7_scms_primary_metric.py` (~2 min): SCMS within-year AUC and pooled AUC after real-time and oracle recentring for every model. Table 10.
+- `rev8_promising_sensitivity.py` (~5 min): delivery promising over cost ratios 1 to 19, conditional quantile versus mode and mode x market lookup tables. Supplementary Table S5.
+- `rev_make_supp_tables.py`: writes Supplementary Tables S2-S5 (markdown) from the tables above.
+- `make_pub_figures.py` now computes Figure 7 ratios from unrounded RMSEs and prints three decimals.
+

@@ -1,0 +1,4 @@
+design,n_features,spearman_rho,p,top5
+complete-case window,106,0.3536,0.0002,macro_FEDFUNDS_lvl; commodity_ps_food_g12; commodity_ps_nonenergy_g12; commodity_ps_agri_g12; disaster_dis_log_deaths_ma3
+masked (late series removed),98,0.8631,0.0000,ar_gscpi_l0; ar_gscpi_ma6; disaster_dis_log_deaths_ma3; ar_gscpi_l1; macro_RSAFS_g12
+original,106,1.0000,,ar_gscpi_l0; freight_FRGEXPUSM649NCIS_g12; disaster_dis_log_deaths_ma3; ar_gscpi_ma6; freight_FRGSHPUSM649NCIS_g1
